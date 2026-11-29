@@ -1,0 +1,37 @@
+:root {
+  color-scheme: light dark;
+  --bg: #fff8f4; --fg: #201a16; --muted: #6b5d54; --card: #ffffff; --line: #ead9cd;
+  --primary: #8a5a2b; --on-primary: #ffffff; --accent: #c96a48;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #17120f; --fg: #efe0d6; --muted: #b7a69a; --card: #221b17; --line: #3a2f28;
+    --primary: #ffb77a; --on-primary: #4c2700; --accent: #e8906f; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg);
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 880px; margin: 0 auto; padding: 32px 16px 48px; }
+header { display: flex; align-items: center; gap: 16px; margin-bottom: 24px; }
+header img { width: 72px; height: 72px; border-radius: 18px; }
+h1 { font-size: 1.8rem; line-height: 1.2; margin: 0; }
+header p { margin: 4px 0 0; color: var(--muted); }
+.grid { display: grid; grid-template-columns: 1fr 300px; gap: 24px; align-items: start; }
+@media (max-width: 720px) { .grid { grid-template-columns: 1fr; } }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 20px 24px; }
+ol { margin: 0; padding-left: 1.3em; }
+ol li { margin: 0 0 14px; }
+ol li:last-child { margin: 0; }
+.qr { text-align: center; }
+.qr img { width: 100%; max-width: 260px; border-radius: 12px; background: #fff; padding: 8px; }
+.qr p { margin: 8px 0 0; color: var(--muted); font-size: .9rem; }
+.badges { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 10px; }
+.badges img { height: 44px; display: block; }
+.open { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px;
+  border-radius: 24px; background: var(--primary); color: var(--on-primary); font-weight: 600; text-decoration: none; }
+.phone-only { display: none; }
+@media (pointer: coarse) { .phone-only { display: block; } }
+.note { color: var(--muted); font-size: .9rem; }
+footer { margin-top: 32px; color: var(--muted); font-size: .9rem; }
+footer a, .card a:not(.open) { color: var(--primary); }
+[data-lang] { display: none; }
+html[lang="en"] [data-lang="en"], html[lang="fr"] [data-lang="fr"] { display: revert; }

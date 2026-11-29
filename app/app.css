@@ -1,0 +1,33 @@
+/* The demo application: a phone's pages, light or dark as the phone is. */
+:root {
+  color-scheme: light dark;
+  --bg: #fff8f4; --fg: #201a16; --muted: #6b5d54; --card: #ffffff; --line: #ead9cd;
+  --primary: #c96a48; --on-primary: #ffffff; --ok: #2e7d32; --warn: #e69200; --err: #c62828;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #17120f; --fg: #efe0d6; --muted: #b7a69a; --card: #221b17; --line: #3a2f28;
+    --primary: #e8906f; --on-primary: #3b1406; --ok: #81c784; --warn: #ffb74d; --err: #ef9a9a; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg);
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { padding: 16px; max-width: 720px; margin: 0 auto; }
+h1 { font-size: 1.3rem; margin: 4px 0 16px; }
+h2 { font-size: 1rem; margin: 24px 0 8px; color: var(--muted); font-weight: 600; }
+.figures { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.figure { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 12px; text-align: center; }
+.figure b { display: block; font-size: 1.6rem; }
+.figure span { color: var(--muted); font-size: .85rem; }
+.list { background: var(--card); border: 1px solid var(--line); border-radius: 16px; margin: 0; padding: 0; list-style: none; }
+.list li { display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-top: 1px solid var(--line); }
+.list li:first-child { border-top: 0; }
+.list .main { flex: 1; min-width: 0; }
+.list .main small { display: block; color: var(--muted); }
+.dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.ok { background: var(--ok); } .warn { background: var(--warn); } .err { background: var(--err); }
+.btn { display: flex; align-items: center; justify-content: center; min-height: 48px; margin: 12px 0; padding: 0 20px;
+  border-radius: 24px; background: var(--primary); color: var(--on-primary); font-weight: 600; text-decoration: none; }
+.btn.tonal { background: transparent; color: var(--primary); border: 1px solid var(--primary); }
+.note { color: var(--muted); font-size: .9rem; }
+[data-lang] { display: none; }
+html[lang="en"] [data-lang="en"], html[lang="fr"] [data-lang="fr"] { display: revert; }

@@ -1,0 +1,10 @@
+{
+  "app": { "name": "Meerkat Demo", "color": "#c96a48" },
+  "tenant": { "id": "acme", "name": "Acme" },
+  "format": "phone",
+  "entries": [
+    { "label": "Dashboard", "url": "/app/" },
+    { "label": "Sites", "url": "/app/sites.html" },
+    { "label": "Notifications", "url": "/app/notify.html" }
+  ]
+}
