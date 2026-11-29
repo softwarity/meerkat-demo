@@ -33,5 +33,3 @@ ol li:last-child { margin: 0; }
 .note { color: var(--muted); font-size: .9rem; }
 footer { margin-top: 32px; color: var(--muted); font-size: .9rem; }
 footer a, .card a:not(.open) { color: var(--primary); }
-[data-lang] { display: none; }
-html[lang="en"] [data-lang="en"], html[lang="fr"] [data-lang="fr"] { display: revert; }

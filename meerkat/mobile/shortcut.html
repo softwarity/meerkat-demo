@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home Screen shortcut</title>
+  <link rel="icon" href="/assets/logo.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    main { max-width: 480px; }
+    .icon { display: block; width: 96px; height: 96px; margin: 0 auto 16px; border-radius: 22px; }
+    h1 { text-align: center; margin-bottom: 16px; }
+    .actions { text-align: center; margin: 16px 0 0; }
+  </style>
+</head>
+<body>
+<main>
+  <img class="icon" src="/meerkat/mobile/v1/shortcut.png" alt="">
+  <h1>Home Screen shortcut</h1>
+  <section class="card">
+    <ol>
+      <li>Allow the download of the configuration profile. <a id="dl" href="/meerkat/mobile/v1/demo.mobileconfig">Download it again</a></li>
+      <li>Open <strong>Settings</strong>, tap <strong>Profile Downloaded</strong> at the top, then <strong>Install</strong>, and enter the phone's passcode.</li>
+    </ol>
+    <p class="note">The shortcut opens the demo in the Meerkat app. In the demo, its name and colour are the demo's own.</p>
+  </section>
+  <p class="actions"><a class="open" href="meerkat://open?p=demo">Back to Meerkat</a></p>
+</main>
+<script>
+  // The profile comes by itself, a moment after the page: Safari asks to
+  // allow it, and Settings takes it from there.
+  setTimeout(function () { location.href = document.getElementById('dl').href; }, 700);
+</script>
+</body>
+</html>
