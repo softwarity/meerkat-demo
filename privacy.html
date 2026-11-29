@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meerkat Companion privacy policy</title>
+  <link rel="icon" href="/assets/logo.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>main { max-width: 720px; } h2 { font-size: 1.15rem; margin: 28px 0 8px; } li { margin: 6px 0; }</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="/assets/logo.png" alt="">
+    <div>
+      <h1>Privacy policy</h1>
+      <p>Meerkat Companion, by Softwarity. Last updated on 30 November 2026.</p>
+    </div>
+  </header>
+
+  <h2>In short</h2>
+  <p>Meerkat Companion has no account with us, shows no ads, and does no tracking or analytics. It talks to the Meerkat gateway you pair it with, which your organisation runs. Softwarity only relays notifications, which are sealed for your device and which we cannot read.</p>
+
+  <h2>What the app sends, and to whom</h2>
+  <ul>
+    <li><strong>To the gateway you pair with</strong> (run by your organisation, not by Softwarity): the name and model of your device, its platform (iOS or Android) and format (phone or tablet), a public key made on the device, and its notification token. Your organisation is responsible for that data and its own privacy rules apply to it. The pages the app opens are your organisation's applications, as in a browser.</li>
+    <li><strong>To the notification relay run by Softwarity</strong>: when your organisation's gateway sends you a notification, the relay receives your device's notification token and the content sealed for your device alone (encrypted with a key only your device and the gateway hold). The relay hands it to Apple or Google for delivery and keeps nothing once they took it.</li>
+    <li><strong>To Apple or Google</strong>: the notification token and the sealed content, to deliver the notification, under their own privacy terms.</li>
+  </ul>
+
+  <h2>What stays on your device</h2>
+  <p>The pairings, their keys (in the device's secure hardware), the icons of your applications and the web data of their pages. Removing a pairing in the app deletes them, and tells the gateway to forget the device.</p>
+
+  <h2>The camera</h2>
+  <p>The camera is used only to scan the pairing QR code. No picture is kept or sent.</p>
+
+  <h2>The demo</h2>
+  <p>Pairing with the demo (demo.softwarity.io) sends nothing: it reads static pages, and its notifications are shown by the app itself.</p>
+
+  <h2>Children</h2>
+  <p>Meerkat Companion is a work tool for an organisation's staff, not meant for children.</p>
+
+  <h2>Changes and contact</h2>
+  <p>This page says when it last changed. For any question about it, contact Softwarity through <a href="https://softwarity.io">softwarity.io</a>.</p>
+
+  <footer><a href="/">demo.softwarity.io</a></footer>
+</main>
+</body>
+</html>
